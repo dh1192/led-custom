@@ -1,39 +1,39 @@
 # GlowRelay
 
-GlowRelay là ứng dụng Windows để đồng bộ LED RGB và ARGB trên mainboard, RAM, quạt và hub tương thích. Một hồ sơ có thể dùng nhiều nguồn điều khiển để đồng bộ thiết bị khác hãng.
+GlowRelay is a Windows app that syncs RGB and ARGB lighting across supported motherboards, memory modules, fans, and lighting hubs. A single profile can control devices from different brands.
 
-![Giao diện GlowRelay](preview/GlowRelay.png)
+![GlowRelay app window](preview/GlowRelay.png)
 
-## Cài đặt nhanh
+## Quick start
 
-1. Tải và chạy [GlowRelay-Setup.exe](GlowRelay-Setup.exe) trên Windows 10 hoặc Windows 11 x64 có .NET Framework 4.8. Bộ cài tạo shortcut **GlowRelay** ngoài Desktop.
-2. Mở GlowRelay và nhấn **Quét lại** nếu vừa cắm thêm thiết bị hoặc vừa bật OpenRGB SDK.
-3. Bật các thiết bị muốn đồng bộ, chọn màu hoặc hiệu ứng rồi nhấn **Lưu**.
+1. Download and run [GlowRelay-Setup.exe](GlowRelay-Setup.exe) on Windows 10 or Windows 11 (x64) with .NET Framework 4.8. Setup creates a **GlowRelay** desktop shortcut.
+2. Open GlowRelay. To switch the interface to English, open **Cài đặt → Ngôn ngữ · English**.
+3. Click **Scan devices** after connecting a device or starting the OpenRGB SDK server. Select the devices you want to sync, choose a color or effect, and click **Save**.
 
-Có thể dùng [GlowRelay.msi](GlowRelay.msi) để cài bằng Windows Installer hoặc chạy [GlowRelay.exe](GlowRelay.exe) trực tiếp ở chế độ portable. Mục **Cài đặt → Khởi động ẩn cùng Windows** quản lý việc mở GlowRelay trong khay hệ thống khi đăng nhập.
+You can also install with [GlowRelay.msi](GlowRelay.msi) or run [GlowRelay.exe](GlowRelay.exe) as a portable app. Use **Settings → Start in tray with Windows** to launch GlowRelay in the system tray when you sign in.
 
-## Thiết bị tương thích
+## Hardware compatibility
 
-| Nguồn điều khiển | Thiết bị và yêu cầu |
+| Control method | Supported devices and requirements |
 | --- | --- |
-| Windows Dynamic Lighting | Thiết bị mà Windows nhận qua HID LampArray. Trên Windows 11, bộ cài đăng ký GlowRelay để Windows có thể cấp quyền điều khiển đèn khi app chạy nền. |
-| Điều khiển trực tiếp | Mainboard và đầu ra ARGB có bộ điều khiển IT5711 tương thích. |
-| OpenRGB SDK | Thiết bị mà OpenRGB nhận được, gồm một số mainboard, RAM và hub ARGB của nhiều hãng. GlowRelay có sẵn mã kết nối SDK. OpenRGB chạy riêng và cung cấp dữ liệu qua `127.0.0.1:6742` với SDK protocol 6. RAM dùng SMBus có thể cần driver PawnIO để OpenRGB truy cập. |
-| ENE HAL | Đường tương thích tùy chọn cho RAM khi máy đã có runtime ENE. Chọn **Cài đặt → RAM qua Windows hoặc OpenRGB** để dùng các nguồn này cho RAM. |
+| Windows Dynamic Lighting | Devices that Windows exposes through HID LampArray. On supported versions of Windows 11, Setup registers GlowRelay for background lighting control. |
+| Direct control | Motherboard lighting and ARGB outputs on compatible IT5711 controllers. |
+| OpenRGB SDK | Motherboards, RAM, and ARGB hubs that OpenRGB detects. GlowRelay includes an SDK client. OpenRGB runs separately as a protocol 6 server at `127.0.0.1:6742`. On Windows, OpenRGB uses the PawnIO driver to access RAM lighting over SMBus. |
+| ENE HAL | Optional control for compatible RAM on systems with the ENE runtime installed. To use Windows or OpenRGB for RAM, select **Settings → Use Windows or OpenRGB for RAM**. |
 
-Mỗi model cần một kênh LED được nguồn điều khiển hỗ trợ. Quạt cắm vào đầu ARGB thụ động dùng kênh LED của mainboard hoặc hub. Nhóm **Quạt và ARGB** hiển thị các đầu ra và hub mà bộ điều khiển báo cáo. [Microsoft Dynamic Lighting](https://learn.microsoft.com/en-us/windows/apps/develop/devices-sensors/lighting-dynamic-lamparray) · [Thiết bị OpenRGB hỗ trợ](https://openrgb.org/releases.html) · [PawnIO](https://pawnio.eu/)
+Support varies by model and lighting controller. Fans plugged into a passive ARGB header use the lighting channel on the motherboard or hub. **Fans and ARGB** lists the outputs and hubs that the controllers report. [Microsoft Dynamic Lighting](https://learn.microsoft.com/en-us/windows/apps/develop/devices-sensors/lighting-dynamic-lamparray) · [OpenRGB releases and supported devices](https://openrgb.org/releases.html) · [PawnIO](https://pawnio.eu/)
 
-## Tính năng
+## Features
 
-- 17 chế độ ánh sáng, gồm hiệu ứng tĩnh, động, theo âm thanh, màn hình và nhiệt độ.
-- Hồ sơ cho từng cách bố trí. Có thể đặt màu riêng, chỉnh hướng hiệu ứng và cân bằng kênh màu theo thiết bị.
-- Sơ đồ LED để đặt tên và sắp xếp thiết bị. Công cụ thử đỏ, xanh lá và xanh dương cho thiết bị hoặc vùng LED tương thích.
-- Chẩn đoán theo thiết bị, có nút **Sao chép chẩn đoán** để chia sẻ đường điều khiển và mã lỗi ghi LED.
+- Choose from 17 lighting modes, including static and animated effects and modes that react to audio, screen content, or temperature.
+- Save profiles for different setups and adjust color, effect direction, and color balance per device.
+- Name and arrange devices in **LED mapping**. Test red, green, or blue on a supported device or lighting zone.
+- Use **Copy diagnostics** to share the active control method and any lighting error codes for each device.
 
-## Khi chưa đổi được màu
+## Troubleshooting
 
-- **RAM hoặc hub chỉ xuất hiện trong OpenRGB.** Bật **SDK Server** trong OpenRGB rồi nhấn **Quét lại** ở GlowRelay. Khi cần điều khiển ngay sau khi đăng nhập, OpenRGB SDK cũng cần chạy.
-- **Windows báo thiết bị đang bận.** Kiểm tra thứ tự ưu tiên của GlowRelay trong **Cài đặt → Cá nhân hóa → Ánh sáng động → Điều khiển ánh sáng nền** trên Windows 11.
-- **GlowRelay báo chưa tìm thấy kênh LED.** Mở **Cài đặt → Chẩn đoán phần cứng → Sao chép chẩn đoán** để lấy model và trạng thái của từng nguồn.
+- **RAM or a hub appears only in OpenRGB.** Start the **SDK Server** in OpenRGB, then click **Scan devices** in GlowRelay. Start OpenRGB at sign-in if you want those devices to sync as soon as GlowRelay opens.
+- **Windows reports that a device is busy.** On Windows 11, check GlowRelay's priority under **Settings → Personalization → Dynamic Lighting → Background light control**.
+- **GlowRelay cannot find a lighting endpoint.** Open **Settings → Hardware diagnostics → Copy diagnostics** to get the model and connection status for each device.
 
-Đọc thêm [hướng dẫn sử dụng và build](docs/GLOWRELAY.md), [cấu trúc dự án](docs/STRUCTURE.md) và [kết quả audit phần cứng](docs/AUDIT.md).
+For more details, see the [user and build guide](docs/GLOWRELAY.md), [project structure](docs/STRUCTURE.md), and [hardware audit](docs/AUDIT.md). These documents are in Vietnamese.

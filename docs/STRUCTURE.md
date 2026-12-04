@@ -13,7 +13,6 @@ led-custom/
 ├── docs/             Hướng dẫn, audit và sơ đồ này
 ├── preview/          Ảnh xem trước
 ├── legacy/           EXE và cấu hình MẠCH. cũ
-├── .understand-anything/  Đồ thị kiến trúc
 ├── build.ps1         Biên dịch EXE
 ├── package.ps1       Đóng gói MSI từ EXE
 ├── GlowRelay.exe     Bản chạy dùng cho mục khởi động cùng Windows
