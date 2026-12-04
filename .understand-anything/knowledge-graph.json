@@ -1,0 +1,607 @@
+{
+  "version": "1.0.0",
+  "kind": "codebase",
+  "project": {
+    "name": "GlowRelay",
+    "languages": [
+      "C#",
+      "XAML",
+      "Rust",
+      "C++",
+      "PowerShell",
+      "Python"
+    ],
+    "frameworks": [
+      "WPF",
+      ".NET Framework 4.8"
+    ],
+    "description": "Ứng dụng điều khiển LED trên Windows",
+    "analyzedAt": "2026-12-03T15:11:36.826Z",
+    "gitCommitHash": ""
+  },
+  "nodes": [
+    {
+      "id": "file:src/app/Program.cs",
+      "type": "file",
+      "name": "Program.cs",
+      "filePath": "src/app/Program.cs",
+      "summary": "Điểm vào WPF và điều phối một phiên ứng dụng.",
+      "tags": [
+        "app"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/app/Session.cs",
+      "type": "file",
+      "name": "Session.cs",
+      "filePath": "src/app/Session.cs",
+      "summary": "Khay, khởi động cùng Windows và hồ sơ.",
+      "tags": [
+        "app"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/app/WindowsSession.cs",
+      "type": "file",
+      "name": "WindowsSession.cs",
+      "filePath": "src/app/WindowsSession.cs",
+      "summary": "Sự kiện nguồn, khóa phiên và chẩn đoán.",
+      "tags": [
+        "app"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/app/app.manifest",
+      "type": "file",
+      "name": "app.manifest",
+      "filePath": "src/app/app.manifest",
+      "summary": "Khai báo DPI của tiến trình.",
+      "tags": [
+        "app"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/ui/ConsoleWindow.cs",
+      "type": "file",
+      "name": "ConsoleWindow.cs",
+      "filePath": "src/ui/ConsoleWindow.cs",
+      "summary": "Cửa sổ điều khiển và nút Lưu.",
+      "tags": [
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/ui/Controls.cs",
+      "type": "file",
+      "name": "Controls.cs",
+      "filePath": "src/ui/Controls.cs",
+      "summary": "Thư viện, xem trước và ánh xạ LED.",
+      "tags": [
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/ui/ComponentInventory.cs",
+      "type": "file",
+      "name": "ComponentInventory.cs",
+      "filePath": "src/ui/ComponentInventory.cs",
+      "summary": "Nhận diện nhóm thiết bị và thông tin Windows.",
+      "tags": [
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/ui/Editor.cs",
+      "type": "file",
+      "name": "Editor.cs",
+      "filePath": "src/ui/Editor.cs",
+      "summary": "Chỉnh lớp hiệu ứng.",
+      "tags": [
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/ui/Layout.cs",
+      "type": "file",
+      "name": "Layout.cs",
+      "filePath": "src/ui/Layout.cs",
+      "summary": "Bố cục đáp ứng và vị trí cửa sổ.",
+      "tags": [
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/ui/LedStrip.cs",
+      "type": "file",
+      "name": "LedStrip.cs",
+      "filePath": "src/ui/LedStrip.cs",
+      "summary": "Vẽ dải xem trước.",
+      "tags": [
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/ui/Mapping.cs",
+      "type": "file",
+      "name": "Mapping.cs",
+      "filePath": "src/ui/Mapping.cs",
+      "summary": "Vị trí và hiệu chỉnh thiết bị.",
+      "tags": [
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/ui/Parameters.cs",
+      "type": "file",
+      "name": "Parameters.cs",
+      "filePath": "src/ui/Parameters.cs",
+      "summary": "Tham số hiệu ứng.",
+      "tags": [
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/ui/Theme.xaml",
+      "type": "file",
+      "name": "Theme.xaml",
+      "filePath": "src/ui/Theme.xaml",
+      "summary": "Tài nguyên WPF.",
+      "tags": [
+        "ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/lighting/Lighting.cs",
+      "type": "file",
+      "name": "Lighting.cs",
+      "filePath": "src/lighting/Lighting.cs",
+      "summary": "Quét thiết bị, lập lịch và gửi khung.",
+      "tags": [
+        "lighting"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/lighting/FusionLighting.cs",
+      "type": "file",
+      "name": "FusionLighting.cs",
+      "filePath": "src/lighting/FusionLighting.cs",
+      "summary": "Gửi màu main và ARGB qua IT5711.",
+      "tags": [
+        "lighting"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/lighting/DramLighting.cs",
+      "type": "file",
+      "name": "DramLighting.cs",
+      "filePath": "src/lighting/DramLighting.cs",
+      "summary": "Điều khiển RAM qua ENE HAL.",
+      "tags": [
+        "lighting"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/lighting/OpenRGB.cs",
+      "type": "file",
+      "name": "OpenRGB.cs",
+      "filePath": "src/lighting/OpenRGB.cs",
+      "summary": "Giao tiếp với SDK OpenRGB cục bộ.",
+      "tags": [
+        "lighting"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/lighting/ColorEngine.cs",
+      "type": "file",
+      "name": "ColorEngine.cs",
+      "filePath": "src/lighting/ColorEngine.cs",
+      "summary": "Hiệu chỉnh màu và chuyển tiếp.",
+      "tags": [
+        "lighting"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/lighting/Inputs.cs",
+      "type": "file",
+      "name": "Inputs.cs",
+      "filePath": "src/lighting/Inputs.cs",
+      "summary": "Nguồn âm thanh, màn hình và nhiệt độ.",
+      "tags": [
+        "lighting"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/lighting/Effects.cs",
+      "type": "file",
+      "name": "Effects.cs",
+      "filePath": "src/lighting/Effects.cs",
+      "summary": "Nạp thư viện kết xuất và gọi ABI.",
+      "tags": [
+        "lighting"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:engine/effects.rs",
+      "type": "file",
+      "name": "effects.rs",
+      "filePath": "engine/effects.rs",
+      "summary": "Tính màu theo hiệu ứng và cung cấp ABI.",
+      "tags": [
+        "engine"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:engine/inputs.rs",
+      "type": "file",
+      "name": "inputs.rs",
+      "filePath": "engine/inputs.rs",
+      "summary": "Xử lý đầu vào hiệu ứng.",
+      "tags": [
+        "engine"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:engine/loopback.cpp",
+      "type": "file",
+      "name": "loopback.cpp",
+      "filePath": "engine/loopback.cpp",
+      "summary": "Đọc âm thanh WASAPI.",
+      "tags": [
+        "engine"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:engine/compositor.rs",
+      "type": "file",
+      "name": "compositor.rs",
+      "filePath": "engine/compositor.rs",
+      "summary": "Hòa trộn các lớp.",
+      "tags": [
+        "engine"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:engine/options.rs",
+      "type": "file",
+      "name": "options.rs",
+      "filePath": "engine/options.rs",
+      "summary": "Tham số engine.",
+      "tags": [
+        "engine"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:build.ps1",
+      "type": "file",
+      "name": "build.ps1",
+      "filePath": "build.ps1",
+      "summary": "Tạo EXE và các thư viện trung gian.",
+      "tags": [
+        "release"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:package.ps1",
+      "type": "file",
+      "name": "package.ps1",
+      "filePath": "package.ps1",
+      "summary": "Tạo MSI từ EXE.",
+      "tags": [
+        "release"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:tests/Verify-Layout.ps1",
+      "type": "file",
+      "name": "Verify-Layout.ps1",
+      "filePath": "tests/Verify-Layout.ps1",
+      "summary": "Kiểm tra bố cục WPF.",
+      "tags": [
+        "release"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:tests/Verify-Release.ps1",
+      "type": "file",
+      "name": "Verify-Release.ps1",
+      "filePath": "tests/Verify-Release.ps1",
+      "summary": "Kiểm tra renderer, hồ sơ và quét thiết bị.",
+      "tags": [
+        "release"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:tests/check_sdk.py",
+      "type": "file",
+      "name": "check_sdk.py",
+      "filePath": "tests/check_sdk.py",
+      "summary": "Kiểm tra SDK bằng server giả lập.",
+      "tags": [
+        "release"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:docs/STRUCTURE.md",
+      "type": "file",
+      "name": "STRUCTURE.md",
+      "filePath": "docs/STRUCTURE.md",
+      "summary": "Sơ đồ thư mục và luồng xử lý.",
+      "tags": [
+        "release"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:docs/AUDIT.md",
+      "type": "file",
+      "name": "AUDIT.md",
+      "filePath": "docs/AUDIT.md",
+      "summary": "Phát hiện và kết quả kiểm tra.",
+      "tags": [
+        "release"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/app/Program.cs",
+      "target": "file:src/ui/ConsoleWindow.cs",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/ui/ConsoleWindow.cs",
+      "target": "file:src/lighting/Lighting.cs",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/lighting/Lighting.cs",
+      "target": "file:src/lighting/FusionLighting.cs",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/lighting/Lighting.cs",
+      "target": "file:src/lighting/DramLighting.cs",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/lighting/Lighting.cs",
+      "target": "file:src/lighting/OpenRGB.cs",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/lighting/Lighting.cs",
+      "target": "file:src/lighting/Effects.cs",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/lighting/Lighting.cs",
+      "target": "file:src/lighting/ColorEngine.cs",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:src/lighting/Effects.cs",
+      "target": "file:engine/effects.rs",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:engine/effects.rs",
+      "target": "file:engine/inputs.rs",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:engine/effects.rs",
+      "target": "file:engine/options.rs",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:engine/effects.rs",
+      "target": "file:engine/compositor.rs",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:engine/inputs.rs",
+      "target": "file:engine/loopback.cpp",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:package.ps1",
+      "target": "file:build.ps1",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 1
+    }
+  ],
+  "layers": [
+    {
+      "id": "app",
+      "name": "Phiên Windows",
+      "description": "Phiên Windows",
+      "nodeIds": [
+        "file:src/app/Program.cs",
+        "file:src/app/Session.cs",
+        "file:src/app/WindowsSession.cs",
+        "file:src/app/app.manifest"
+      ]
+    },
+    {
+      "id": "ui",
+      "name": "Giao diện",
+      "description": "Giao diện",
+      "nodeIds": [
+        "file:src/ui/ConsoleWindow.cs",
+        "file:src/ui/Controls.cs",
+        "file:src/ui/ComponentInventory.cs",
+        "file:src/ui/Editor.cs",
+        "file:src/ui/Layout.cs",
+        "file:src/ui/LedStrip.cs",
+        "file:src/ui/Mapping.cs",
+        "file:src/ui/Parameters.cs",
+        "file:src/ui/Theme.xaml"
+      ]
+    },
+    {
+      "id": "lighting",
+      "name": "Điều khiển LED",
+      "description": "Điều khiển LED",
+      "nodeIds": [
+        "file:src/lighting/Lighting.cs",
+        "file:src/lighting/FusionLighting.cs",
+        "file:src/lighting/DramLighting.cs",
+        "file:src/lighting/OpenRGB.cs",
+        "file:src/lighting/ColorEngine.cs",
+        "file:src/lighting/Inputs.cs",
+        "file:src/lighting/Effects.cs"
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Kết xuất",
+      "description": "Kết xuất",
+      "nodeIds": [
+        "file:engine/effects.rs",
+        "file:engine/inputs.rs",
+        "file:engine/loopback.cpp",
+        "file:engine/compositor.rs",
+        "file:engine/options.rs"
+      ]
+    },
+    {
+      "id": "release",
+      "name": "Build và kiểm tra",
+      "description": "Build và kiểm tra",
+      "nodeIds": [
+        "file:build.ps1",
+        "file:package.ps1",
+        "file:tests/Verify-Layout.ps1",
+        "file:tests/Verify-Release.ps1",
+        "file:tests/check_sdk.py",
+        "file:docs/STRUCTURE.md",
+        "file:docs/AUDIT.md"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "order": 1,
+      "title": "Phiên Windows",
+      "description": "Phiên Windows",
+      "nodeIds": [
+        "file:src/app/Program.cs",
+        "file:src/app/Session.cs",
+        "file:src/app/WindowsSession.cs",
+        "file:src/app/app.manifest"
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Giao diện",
+      "description": "Giao diện",
+      "nodeIds": [
+        "file:src/ui/ConsoleWindow.cs",
+        "file:src/ui/Controls.cs",
+        "file:src/ui/ComponentInventory.cs",
+        "file:src/ui/Editor.cs",
+        "file:src/ui/Layout.cs",
+        "file:src/ui/LedStrip.cs",
+        "file:src/ui/Mapping.cs",
+        "file:src/ui/Parameters.cs",
+        "file:src/ui/Theme.xaml"
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Điều khiển LED",
+      "description": "Điều khiển LED",
+      "nodeIds": [
+        "file:src/lighting/Lighting.cs",
+        "file:src/lighting/FusionLighting.cs",
+        "file:src/lighting/DramLighting.cs",
+        "file:src/lighting/OpenRGB.cs",
+        "file:src/lighting/ColorEngine.cs",
+        "file:src/lighting/Inputs.cs",
+        "file:src/lighting/Effects.cs"
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Kết xuất",
+      "description": "Kết xuất",
+      "nodeIds": [
+        "file:engine/effects.rs",
+        "file:engine/inputs.rs",
+        "file:engine/loopback.cpp",
+        "file:engine/compositor.rs",
+        "file:engine/options.rs"
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Build và kiểm tra",
+      "description": "Build và kiểm tra",
+      "nodeIds": [
+        "file:build.ps1",
+        "file:package.ps1",
+        "file:tests/Verify-Layout.ps1",
+        "file:tests/Verify-Release.ps1",
+        "file:tests/check_sdk.py",
+        "file:docs/STRUCTURE.md",
+        "file:docs/AUDIT.md"
+      ]
+    }
+  ]
+}
